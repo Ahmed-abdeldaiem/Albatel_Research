@@ -5,8 +5,8 @@ import Link from "next/link";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { ORG_MAPS_URL, ORG_PHONE_DISPLAY, ORG_WHATSAPP_URL } from "@/lib/org-contact";
 
-const DEV_LINKEDIN = "https://www.linkedin.com/in/ahmed-abdeldaiem-a26079227/";
-const DEV_GMAIL = "ahmadabdeldaiem18@gmail.com";
+/** الملف التعريفي للمطوّر — يُفتح من اسمه في شريط الحقوق */
+const DEV_PROFILE_URL = "https://ahmadabdeldaiem.vercel.app/en";
 
 /**
  * روابط وسائل التواصل للمؤسسة — غيّر القيم هنا فقط.
@@ -299,33 +299,25 @@ export function SiteFooter() {
           <p className="text-center text-xs leading-relaxed text-slate-500 dark:text-slate-500 sm:text-start">
             © {year} {t("footer.rightsLine")}
           </p>
-          <div className="flex flex-wrap items-center justify-center gap-2 sm:justify-end">
-            <span className="text-xs text-slate-500 dark:text-slate-500">
-              {t("footer.developedBy")}{" "}
-              <span className="font-semibold text-slate-700 dark:text-slate-300">
+          <p className="text-center text-xs text-slate-500 dark:text-slate-500 sm:text-end">
+            {t("footer.developedBy")}{" "}
+            {/* الاسم رابط للملف التعريفي: يتحوّل لونه إلى تدرّج العلامة ويُرسم تحته خط ينمو من بدايته */}
+            <a
+              href={DEV_PROFILE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={t("footer.devProfileAria")}
+              className="group relative inline-block rounded-sm font-semibold text-slate-700 transition-colors duration-300 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500/60 focus-visible:ring-offset-2 dark:text-slate-300 dark:focus-visible:ring-offset-ink-950"
+            >
+              <span className="bg-gradient-to-r from-brand-600 to-cyan-500 bg-clip-text transition-colors duration-300 ease-out group-hover:text-transparent group-focus-visible:text-transparent dark:from-brand-300 dark:to-cyan-300">
                 {t("footer.devName")}
               </span>
-            </span>
-            <div dir="ltr" className="flex items-center gap-1.5">
-              <a
-                href={`mailto:${DEV_GMAIL}`}
-                className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-slate-200/90 text-[11px] text-slate-700 ring-1 ring-slate-300/70 transition hover:bg-brand-500/15 hover:text-brand-700 dark:bg-white/10 dark:text-slate-200 dark:ring-white/10 dark:hover:bg-brand-500/20 dark:hover:text-brand-200"
-                aria-label={t("footer.devGmail")}
-                title={DEV_GMAIL}
-              >
-                <i className="fa-brands fa-google" aria-hidden />
-              </a>
-              <a
-                href={DEV_LINKEDIN}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-[#0a66c2] text-[11px] text-white shadow-sm transition hover:brightness-110"
-                aria-label={t("footer.devLinkedIn")}
-              >
-                <i className="fa-brands fa-linkedin-in" aria-hidden />
-              </a>
-            </div>
-          </div>
+              <span
+                className="pointer-events-none absolute -bottom-0.5 start-0 h-px w-full scale-x-0 bg-gradient-to-r from-brand-500 to-cyan-400 transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-x-100 group-focus-visible:scale-x-100 ltr:origin-left rtl:origin-right"
+                aria-hidden
+              />
+            </a>
+          </p>
         </div>
       </div>
     </footer>
