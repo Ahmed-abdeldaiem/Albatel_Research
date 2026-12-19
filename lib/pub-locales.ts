@@ -158,6 +158,10 @@ export const pubLocalesAr = {
   corruption: {
     badge: "إصدار المؤسسة",
     title: "الفساد والاحتيال في الرياضة",
+    videoKicker: "إعلان رسمي",
+    videoTitle: "«الفساد والاحتيال في الرياضة» في معرض القاهرة الدولي للكتاب 2027",
+    videoSubtitle:
+      "لقاء مع المؤلفين في الدورة الـ58 — الخميس 21 يناير 2027 من 6 إلى 7 مساءً، مركز مصر للمعارض الدولية، القاعة (1) · C26.",
     subtitle: "ثمانية عشر فصلاً بين النظرية والتطبيق والرقابة والحوكمة",
     authors: "تأليف: باتل الباتل، محمد عرفة، ووليد منير",
     publisherNote: "دار النشر: دار فاروس للنشر والتوزيع",
@@ -386,6 +390,10 @@ export const pubLocalesEn = {
   corruption: {
     badge: "Foundation title",
     title: "Corruption and Fraud in Sport",
+    videoKicker: "Official announcement",
+    videoTitle: "“Corruption and Fraud in Sport” at the Cairo International Book Fair 2027",
+    videoSubtitle:
+      "A session with the authors at the 58th edition — Thursday 21 January 2027, 6–7 pm, Egypt International Exhibition Center, Hall (1) · C26.",
     subtitle: "Eighteen chapters bridging theory, practice, oversight, and governance",
     authors: "By Batil Al-Batil, Mohamed Arafa, and Walid Munir",
     publisherNote: "Publisher: Pharos Publishing & Distribution.",

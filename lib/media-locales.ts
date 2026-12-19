@@ -98,18 +98,27 @@ export const mediaLocalesAr = {
   // الفعالية القادمة — تُعرض في الرئيسية وصفحة /news (انظر `lib/events.ts`)
   // ═══════════════════════════════════════════════════════════════════════════
   events: {
-    kicker: "فعالية قادمة",
-    sectionTitle: "على موعد مع معرض القاهرة الدولي للكتاب",
+    kicker: "إعلان رسمي",
+    sectionTitle: "مشاركة رسمية في معرض القاهرة الدولي للكتاب",
     items: {
-      cairoFairNext: {
-        badge: "قريبًا",
-        dateLabel: "الموعد يُعلن قريبًا",
-        location: "القاهرة، جمهورية مصر العربية",
-        title: "معرض القاهرة الدولي للكتاب — الدورة القادمة",
-        body: "بعد لقاءٍ مثمر مع القرّاء في الدورة الماضية، نتطلّع للمشاركة بإصداراتنا في الدورة القادمة من معرض القاهرة الدولي للكتاب، مع لقاءات مع المؤلفين وحفلات توقيع.",
-        note: "سنُعلن موعد المعرض ومكان الجناح ومواعيد حفلات التوقيع فور تحديدها",
-        cta: "تعرّف على إصداراتنا",
-        imageAlt: "مؤلفو كتاب اقتصاديات كرة القدم في ندوة بمعرض القاهرة الدولي للكتاب",
+      cairoFair2027: {
+        badge: "رسميًا",
+        dateLabel: "الدورة 58 · يناير 2027",
+        location: "معرض القاهرة الدولي للكتاب",
+        title: "لقاء حول كتاب «الفساد والاحتيال في الرياضة»",
+        body: "يشارك كتابنا «الفساد والاحتيال في الرياضة» رسميًا في الدورة الـ58 من معرض القاهرة الدولي للكتاب، في لقاء مع المؤلفين باتل عبدالله الباتل ومحمد عرفة ووليد منير — برعاية مؤسسة الباتل، الراعي الأول للإصدار.",
+        detailDate: "الخميس 21 يناير 2027",
+        detailTime: "من 6 إلى 7 مساءً",
+        detailVenue: "مركز مصر للمعارض الدولية · التجمع الخامس",
+        detailHall: "القاعة (1) · C26",
+        cta: "تفاصيل الكتاب",
+        secondaryCta: "شاهد الإعلان",
+        imageAlt:
+          "ملصق لقاء كتاب الفساد والاحتيال في الرياضة في معرض القاهرة الدولي للكتاب، الخميس 21 يناير 2027 من 6 إلى 7 مساءً",
+        /** لبيانات Event المنظّمة (SEO) فقط */
+        venueName: "مركز مصر للمعارض الدولية — القاعة (1) · C26",
+        venueLocality: "التجمع الخامس، القاهرة الجديدة",
+        authorNames: ["باتل عبدالله الباتل", "محمد عرفة", "وليد منير"],
       },
     },
   },
@@ -240,18 +249,26 @@ export const mediaLocalesEn = {
   },
 
   events: {
-    kicker: "Upcoming event",
-    sectionTitle: "Our next stop: the Cairo International Book Fair",
+    kicker: "Official announcement",
+    sectionTitle: "Officially at the Cairo International Book Fair",
     items: {
-      cairoFairNext: {
-        badge: "Coming soon",
-        dateLabel: "Dates to be announced",
-        location: "Cairo, Egypt",
-        title: "Cairo International Book Fair — next edition",
-        body: "After a rewarding meeting with readers at the last edition, we look forward to taking part with our publications in the next Cairo International Book Fair, with meet-the-authors sessions and book signings.",
-        note: "We will announce the fair dates, our booth location and signing times as soon as they are confirmed",
-        cta: "Explore our publications",
-        imageAlt: "Authors of Football Economics at a seminar during the Cairo International Book Fair",
+      cairoFair2027: {
+        badge: "Official",
+        dateLabel: "58th edition · January 2027",
+        location: "Cairo International Book Fair",
+        title: "A session on “Corruption and Fraud in Sport”",
+        body: "Our book “Corruption and Fraud in Sport” officially takes part in the 58th Cairo International Book Fair, with a session featuring its authors Batil Abdullah Al-Batil, Mohamed Arafa and Walid Munir — sponsored by the Albatel Foundation, the title's lead sponsor.",
+        detailDate: "Thursday, 21 January 2027",
+        detailTime: "6:00 – 7:00 pm",
+        detailVenue: "Egypt International Exhibition Center · Fifth Settlement",
+        detailHall: "Hall (1) · C26",
+        cta: "About the book",
+        secondaryCta: "Watch the announcement",
+        imageAlt:
+          "Poster for the Corruption and Fraud in Sport session at the Cairo International Book Fair, Thursday 21 January 2027, 6–7 pm",
+        venueName: "Egypt International Exhibition Center — Hall (1) · C26",
+        venueLocality: "Fifth Settlement, New Cairo",
+        authorNames: ["Batil Abdullah Al-Batil", "Mohamed Arafa", "Walid Munir"],
       },
     },
   },

@@ -79,6 +79,8 @@ export const BOOKS: BookRecord[] = [
     authorKeys: ["batil", "mohamed", "walid"],
     /** لا يُعرض في جرير — التوزيع عبر المؤسسة في مصر */
     galleries: { cairo: [], riyadh: [], jarir: [] },
+    /** الإعلان الرسمي لمشاركة الكتاب في معرض القاهرة الدولي للكتاب 2027 */
+    youtubeId: "nY8w7_x2Tmk",
   },
 ];
 
