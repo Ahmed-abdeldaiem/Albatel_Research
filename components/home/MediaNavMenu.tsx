@@ -216,7 +216,7 @@ export function MediaNavMenu({
         aria-current={isActive ? "page" : undefined}
         onClick={() => setDesktopOpen((open) => !open)}
       >
-        {t("nav.media")}
+        {t("nav.mediaShort")}
         <i
           className={`fa-solid fa-chevron-down text-[0.55rem] opacity-70 transition-transform duration-300 ease-out ${desktopOpen ? "rotate-180" : ""}`}
           aria-hidden

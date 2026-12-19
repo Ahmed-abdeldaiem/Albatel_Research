@@ -10,6 +10,11 @@ const ar = {
     board: "تشكيل المجلس",
     research: "لجنة البحوث",
     translation: "لجنة الترجمة",
+    /** تسميات مختصرة لشريط سطح المكتب — العربية تبقى كما هي، والإنجليزية أقصر لتتسع الروابط */
+    boardShort: "تشكيل المجلس",
+    researchShort: "لجنة البحوث",
+    translationShort: "لجنة الترجمة",
+    mediaShort: "المركز الإعلامي",
     publications: "إصداراتنا",
     viewAllPublications: "عرض كل الإصدارات",
     publicationsMenu: "قائمة الإصدارات",
@@ -582,6 +587,10 @@ const en = {
     board: "Board of trustees",
     research: "Research committee",
     translation: "Translation committee",
+    boardShort: "Board",
+    researchShort: "Research",
+    translationShort: "Translation",
+    mediaShort: "Media",
     publications: "Publications",
     viewAllPublications: "View all publications",
     publicationsMenu: "Publications menu",
@@ -1143,7 +1152,7 @@ const en = {
   media: mediaLocalesEn,
   brand: {
     short: "Albatel Research",
-    name: "مؤسسة باتل عبدالله الباتل ",
+    name: "مؤسسة باتل عبدالله الباتل",
   },
 } as const;
 

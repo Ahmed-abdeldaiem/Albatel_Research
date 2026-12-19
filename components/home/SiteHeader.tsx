@@ -17,6 +17,8 @@ import { PublicationsNavMenu } from "@/components/home/PublicationsNavMenu";
 type NavItem = {
   href: string;
   label: string;
+  /** تسمية أقصر لشريط سطح المكتب (الإنجليزية أطول من أن تتسع كاملة) */
+  shortLabel?: string;
   menu?: "publications" | "media";
 };
 
@@ -29,9 +31,13 @@ export function SiteHeader() {
   const nav: NavItem[] = [
     { href: "/", label: t("nav.home") },
     { href: "/about", label: t("nav.about") },
-    { href: "/board", label: t("nav.board") },
-    { href: "/research-committee", label: t("nav.research") },
-    { href: "/translation-committee", label: t("nav.translation") },
+    { href: "/board", label: t("nav.board"), shortLabel: t("nav.boardShort") },
+    { href: "/research-committee", label: t("nav.research"), shortLabel: t("nav.researchShort") },
+    {
+      href: "/translation-committee",
+      label: t("nav.translation"),
+      shortLabel: t("nav.translationShort"),
+    },
     { href: "/publications", label: t("nav.publications"), menu: "publications" },
     { href: "/news", label: t("nav.media"), menu: "media" },
     { href: "/contact", label: t("nav.contact") },
@@ -155,7 +161,11 @@ export function SiteHeader() {
             <span className="block text-[0.65rem] font-semibold uppercase tracking-[0.16em] text-brand-600 dark:text-brand-300/90">
               {t("brand.short")}
             </span>
-            <span className="block truncate text-sm font-bold leading-tight text-slate-900 dark:text-white lg:text-base">
+            {/* الاسم عربي في اللغتين — `dir="rtl"` ليُقتطع من طرفه الصحيح عند ضيق المساحة */}
+            <span
+              dir="rtl"
+              className="block truncate text-start text-sm font-bold leading-tight text-slate-900 dark:text-white lg:text-base"
+            >
               {t("brand.name")}
             </span>
           </span>
@@ -184,8 +194,12 @@ export function SiteHeader() {
                       isActive={active}
                     />
                   ) : (
-                    <Link href={item.href} className={linkDesktop(active)}>
-                      {item.label}
+                    <Link
+                      href={item.href}
+                      className={linkDesktop(active)}
+                      title={item.shortLabel && item.shortLabel !== item.label ? item.label : undefined}
+                    >
+                      {item.shortLabel ?? item.label}
                     </Link>
                   )}
                 </li>
