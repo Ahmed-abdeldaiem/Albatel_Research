@@ -14,7 +14,6 @@ const DEV_PROFILE_URL = "https://ahmadabdeldaiem.vercel.app/en";
  * اترك أي حقل فارغًا (`""`) إذا لم يكن الحساب جاهزًا بعد.
  */
 const SOCIAL_MEDIA_URLS = {
-  tiktok: "https://www.tiktok.com/@albatel_research",
   youtube: "https://www.youtube.com/@AlbatelResearch",
   facebook: "https://www.facebook.com/batelresearch",
   x: "https://x.com/AlbatelResearch",
@@ -30,13 +29,6 @@ const socialPlaceholders: ReadonlyArray<{
   label: string;
   hover: string;
 }> = [
-  {
-    platform: "tiktok",
-    icon: "fa-brands fa-tiktok",
-    label: "TikTok",
-    hover:
-      "hover:bg-[#000000] hover:text-white hover:ring-[#25F4EE]/60 hover:shadow-[0_8px_22px_-8px_rgba(37,244,238,0.55)]",
-  },
   {
     platform: "youtube",
     icon: "fa-brands fa-youtube",
